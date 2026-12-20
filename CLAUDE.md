@@ -2,6 +2,7 @@
 
 개인용 사진 위젯 앱(TestFlight 전용). SwiftUI + WidgetKit, XcodeGen(`project.yml`)으로 CI에서 프로젝트 생성.
 빌드: `gh workflow run ios-build.yml -R Yewon419/photo-widget` → TestFlight 내부 그룹 "나"에 자동 배포.
+검증: 테스트·린트 타깃이 없고 로컬에 Xcode도 없어서 컴파일 확인은 위 CI 빌드뿐이다. 실행하면 TestFlight 배포까지 같이 되므로 대표님 지시가 있을 때만 돌린다.
 
 ## 식별자
 - 앱 `com.windgarden.photowidget`, 위젯 `com.windgarden.photowidget.widget`
